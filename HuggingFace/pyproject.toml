@@ -1,0 +1,11 @@
+[project]
+name = "huggingface"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pygame-ce>=2.5.7",
+    "torch>=2.13.0",
+    "transformers>=5.14.1",
+]
